@@ -21,3 +21,13 @@ A partir de la base de datos de ventas (`Ventas_Tech_DB`), escribí consultas en
 - **Ventas de marzo:** en el mes analizado hubo 10 pedidos en total, con un gasto promedio de $644.40 por compra.
 - **Productos con mayores ingresos:** los productos 1 y 3 (Laptop y Monitor) son los que más dinero recaudaron porque tienen un precio más alto. Otros productos, como el Mouse inalámbrico, se vendieron en gran cantidad (13 unidades), pero al ser más baratos suman menos dinero en total.
 - **Clientes que vuelven:** los 5 clientes registrados compraron más de una vez, lo que demuestra que ya conocen la tienda y tienen interés en seguir comprando.
+ 
+ ---
+ 
+# Pre-entrega 5: Consultas SQL con JOINs y UNION
+Este script (`m5_consultas_joins.sql`) contiene:
+- Vista base consolidada para el proyecto RetailPro con `INNER JOIN`.
+- Detección de clientes sin compras mediante `LEFT JOIN`.
+- Identificación de productos sin ventas mediante `LEFT JOIN`.
+- Consolidación por períodos con `UNION ALL` y agregaciones.
+- Hallazgos y conclusiones de negocio comentados para cada consulta.
